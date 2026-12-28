@@ -1,6 +1,8 @@
 {
   "rewrites": [
     { "source": "/", "destination": "/public/index.html" },
+    { "source": "/:file.css", "destination": "/static/css/:file.css" },
+    { "source": "/:file.js", "destination": "/static/js/:file.js" },
     { "source": "/static/:path*", "destination": "/static/:path*" },
     { "source": "/assets/:path*", "destination": "/assets/:path*" },
     { "source": "/:path*", "destination": "/public/:path*" }
